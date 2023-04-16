@@ -7,8 +7,6 @@ In this guide, I’m using tree master node and five worker nodes. The hardware 
     Memory: 4GB RAM 
     Disk Capacity: 64 GB
 
-***
-
     Parallels Virtualization
     Master Nodes: 5
     Minimal install Ubuntu 22.04
