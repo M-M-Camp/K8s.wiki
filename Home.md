@@ -8,18 +8,25 @@ In this guide, I’m using one master node and two worker nodes. The hardware sp
 
 Nodes that will be used in this guide.
 
-    Master Node: 192.168.1.10 – k8s-master.nvtienanh.local
-    First Worker Node: 192.168.1.11 – k8s-worker1.nvtienanh.local
-    Second Worker Node: 192.168.1.12 – k8s-worker2.nvtienanh.local
+    Master Node: 10.20.30.200 – k8s-mn01.wiibee.it
+    Master Node: 10.20.30.201 – k8s-mn02.wiibee.it
+    Master Node: 10.20.30.202 – k8s-mn03.wiibee.it
+    Worker Node: 10.20.30.210 – k8s-wn01.wiibee.it
+    Worker Node: 10.20.30.211 – k8s-wn02.wiibee.it
+    Worker Node: 10.20.30.212 – k8s-wn03.wiibee.it
+    Worker Node: 10.20.30.213 – k8s-wn04.wiibee.it
+    Worker Node: 10.20.30.214 – k8s-wn05.wiibee.it
 
 Upgrade your Ubuntu servers
+
     sudo apt update
     sudo apt upgrade -y
     sudo reboot
 Set hostname and add entries in the hosts file
 
 On master node:
-sudo hostnamectl set-hostname "k8s-master.nvtienanh.local"
+
+    sudo hostnamectl set-hostname "k8s-master.nvtienanh.local"
 
 On worker 1:
 sudo hostnamectl set-hostname "k8s-worker1.nvtienanh.local"
