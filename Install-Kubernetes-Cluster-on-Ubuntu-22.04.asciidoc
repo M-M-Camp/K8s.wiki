@@ -1,10 +1,20 @@
-In this guide, I’m using one master node and two worker nodes. The hardware specs:
+In this guide, I’m using tree master node and five worker nodes. The hardware specs:
 
-    Lenovo Tiny M73
+    Parallels Virtualization
+    Master Nodes: 3
     Minimal install Ubuntu 22.04
-    8GB RAM DDR3
-    CPU core-i5 4570T (2 cores)
-    128 GB SSD
+    Process's: CPU 2 cores
+    Memory: 4GB RAM 
+    Disk Capacity: 64 GB
+
+***
+
+    Parallels Virtualization
+    Master Nodes: 5
+    Minimal install Ubuntu 22.04
+    Process's: CPU 2 cores
+    Memory: 4GB RAM 
+    Disk Capacity: 64 GB
 
 Nodes that will be used in this guide.
 
