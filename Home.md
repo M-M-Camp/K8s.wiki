@@ -13,9 +13,9 @@ Nodes that will be used in this guide.
     Second Worker Node: 192.168.1.12 – k8s-worker2.nvtienanh.local
 
 Upgrade your Ubuntu servers
-sudo apt update
-sudo apt upgrade -y
-sudo reboot
+    sudo apt update
+    sudo apt upgrade -y
+    sudo reboot
 Set hostname and add entries in the hosts file
 
 On master node:
